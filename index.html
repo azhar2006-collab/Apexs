@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Apex Collectives — Handcrafted Miniature Library Wall Clocks</title>
+  <meta name="description" content="Apex Collectives crafts bespoke 3D miniature bookshelf diorama wall clocks with warm micro-LED lighting and silent sweep quartz precision. Order directly via WhatsApp." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient grain & gold radial background layers -->
+  <div class="ambient-canvas" aria-hidden="true"></div>
+
+  <!-- Top Utility Ribbon -->
+  <div class="top-ribbon">
+    <div class="container top-ribbon-inner">
+      <p class="ribbon-copy">
+        <span class="spark-icon" aria-hidden="true">✦</span>
+        Hand-Assembled Artisan Editions · Silent Sweep Movement · Direct WhatsApp Concierge
+      </p>
+      <div class="currency-switch" role="group" aria-label="Currency selector">
+        <button type="button" class="currency-btn active" data-currency="INR">INR ₹</button>
+        <span class="divider-dot" aria-hidden="true">·</span>
+        <button type="button" class="currency-btn" data-currency="USD">USD $</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Apex Collectives Home">
+        <div class="brand-medallion">
+          <img src="assets/logo.png" alt="Apex Collectives Emblem" width="46" height="46" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">APEX COLLECTIVES</span>
+          <span class="brand-sub">Horological Dioramas</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#craftsmanship" class="nav-link">Craftsmanship</a>
+        <a href="#ordering" class="nav-link">WhatsApp Order</a>
+        <a href="#bespoke" class="nav-link">Bespoke</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon-text" id="openBagBtn" aria-label="Open order bag">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="bag-label">Order Bag</span>
+          <span class="bag-count" id="bagCountBadge">0</span>
+        </button>
+
+        <a href="#collection" class="btn btn-gold btn-sm desktop-only-cta" id="headerWhatsAppBtn">
+          <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.03 2a9.97 9.97 0 0 0-8.49 15.22L2.4 21.6l4.5-1.12A9.98 9.98 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.41-.51.07-1.16.1-1.88-.13-.43-.14-.99-.33-1.7-.64-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+          </svg>
+          <span>Concierge</span>
+        </a>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-panel" id="mobileNavPanel" aria-hidden="true">
+      <a href="#collection" class="mobile-nav-link">The Collection</a>
+      <a href="#craftsmanship" class="mobile-nav-link">Craftsmanship &amp; Size Guide</a>
+      <a href="#ordering" class="mobile-nav-link">How WhatsApp Ordering Works</a>
+      <a href="#bespoke" class="mobile-nav-link">Bespoke Commissions</a>
+      <a href="#faq" class="mobile-nav-link">Collector FAQ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Showcase Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="spark-icon" aria-hidden="true">✦</span>
+            <span>Curated Architectural Timepieces</span>
+          </div>
+
+          <h1 class="hero-title">
+            Living Miniature Worlds,
+            <em>Framed in Time.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Discover Apex Collectives’ signature circular bookshelf diorama wall clocks — where hand-assembled miniature libraries, warm ambient lighting, and whisper-quiet quartz horology transform every wall into an heirloom centerpiece.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#collection" class="btn btn-gold btn-lg">
+              <span>Explore Signature Editions</span>
+              <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" id="heroQuickOrderBtn">
+              <span class="wa-live-dot" aria-hidden="true"></span>
+              <span>Order via WhatsApp</span>
+            </button>
+          </div>
+
+          <div class="hero-hallmarks">
+            <div class="hallmark">
+              <span class="hallmark-value">50+</span>
+              <span class="hallmark-label">Hand-Placed Miniatures per Clock</span>
+            </div>
+            <div class="hallmark-divider" aria-hidden="true"></div>
+            <div class="hallmark">
+              <span class="hallmark-value">0 dB</span>
+              <span class="hallmark-label">Silent Sweep Quartz Movement</span>
+            </div>
+            <div class="hallmark-divider" aria-hidden="true"></div>
+            <div class="hallmark">
+              <span class="hallmark-value">2700K</span>
+              <span class="hallmark-label">Warm Ambient Micro-Lighting</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Exhibition Frame -->
+        <div class="hero-stage reveal">
+          <div class="stage-frame" id="heroStageFrame">
+            <div class="stage-glow" id="heroStageGlow" aria-hidden="true"></div>
+
+            <div class="stage-topbar">
+              <span class="stage-edition-pill" id="heroStageEdition">Edition 01 · Signature Bestseller</span>
+              <button type="button" class="lighting-toggle" id="ambientToggleBtn" aria-pressed="true" title="Toggle warm ambient presentation">
+                <span class="bulb-dot" aria-hidden="true"></span>
+                <span id="ambientToggleLabel">Warm Glow: On</span>
+              </button>
+            </div>
+
+            <div class="stage-image-wrap">
+              <img
+                id="heroStageImage"
+                src="assets/product-emerald-study.jpg"
+                alt="The Emerald Conservatory Miniature Library Wall Clock"
+                class="stage-image"
+              />
+            </div>
+
+            <div class="stage-caption-bar">
+              <div class="stage-caption-info">
+                <h2 class="stage-product-name" id="heroStageName">The Emerald Conservatory</h2>
+                <p class="stage-product-price" id="heroStagePrice">₹3,899</p>
+              </div>
+              <button type="button" class="btn btn-gold btn-sm" id="heroInspectBtn">
+                Inspect &amp; Order
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive 3-Edition Switcher Strip -->
+          <div class="hero-switcher" role="tablist" aria-label="Preview signature timepiece editions">
+            <button type="button" class="switcher-thumb active" data-hero-id="emerald-conservatory" role="tab" aria-selected="true">
+              <img src="assets/product-emerald-study.jpg" alt="Emerald Conservatory preview" />
+              <div class="switcher-meta">
+                <span>01</span>
+                <strong>Emerald</strong>
+              </div>
+            </button>
+            <button type="button" class="switcher-thumb" data-hero-id="burgundy-library" role="tab" aria-selected="false">
+              <img src="assets/product-burgundy-library.jpg" alt="Burgundy Library preview" class="crop-burgundy" />
+              <div class="switcher-meta">
+                <span>02</span>
+                <strong>Burgundy</strong>
+              </div>
+            </button>
+            <button type="button" class="switcher-thumb" data-hero-id="walnut-brick-parlor" role="tab" aria-selected="false">
+              <img src="assets/product-walnut-parlor.jpg" alt="Walnut Brick Parlor preview" />
+              <div class="switcher-meta">
+                <span>03</span>
+                <strong>Walnut Brick</strong>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Collection Grid -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow centered">
+            <span class="spark-icon" aria-hidden="true">✦</span>
+            <span>The Signature Trio</span>
+          </div>
+          <h2 class="section-title">Three Handcrafted Diorama Editions</h2>
+          <p class="section-subtitle">
+            Each timepiece is individually assembled inside a sculpted round shadow-box frame. Select your preferred diameter, inspect every miniature detail, and place your order directly through WhatsApp.
+          </p>
+        </div>
+
+        <!-- Category / Mood Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter collection by style">
+          <button type="button" class="filter-pill active" data-filter="all">All Editions (3)</button>
+          <button type="button" class="filter-pill" data-filter="illuminated">Botanical &amp; Illuminated</button>
+          <button type="button" class="filter-pill" data-filter="literary">Literary Classics</button>
+          <button type="button" class="filter-pill" data-filter="vintage">Cottage &amp; Vintage</button>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Rendered by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship & Anatomy Section -->
+    <section class="section craft-section" id="craftsmanship">
+      <div class="container">
+        <div class="craft-layout">
+          <div class="craft-intro reveal">
+            <div class="eyebrow">
+              <span class="spark-icon" aria-hidden="true">✦</span>
+              <span>The Atelier Standard</span>
+            </div>
+            <h2 class="section-title">Built Like a Gallery Miniature, Engineered for Everyday Timekeeping</h2>
+            <p class="section-copy">
+              Every Apex Collectives timepiece balances fine diorama craftsmanship with reliable daily horology. No mass-stamped prints — every shelf features dimensional wooden architecture, tactile book spines, ceramic curios, and precision quartz hands.
+            </p>
+
+            <!-- Interactive Scale Visualizer -->
+            <div class="size-guide-card">
+              <div class="size-guide-head">
+                <div>
+                  <span class="size-guide-eyebrow">Wall Proportion Guide</span>
+                  <h3 class="size-guide-title">Compare Edition Diameters</h3>
+                </div>
+                <div class="size-guide-toggle" role="group" aria-label="Preview clock size on wall">
+                  <button type="button" class="scale-btn active" data-scale="12">12" Studio</button>
+                  <button type="button" class="scale-btn" data-scale="16">16" Gallery</button>
+                </div>
+              </div>
+
+              <div class="wall-preview-box">
+                <div class="wall-clock-silhouette size-12" id="wallScaleCircle">
+                  <img src="assets/product-emerald-study.jpg" alt="Wall scale preview" />
+                  <span class="dimension-tag" id="wallScaleLabel">12" · 30 cm</span>
+                </div>
+                <div class="console-line" aria-hidden="true">
+                  <span class="console-top"></span>
+                  <span class="console-caption">Standard Study Desk / Mantel Width (120 cm)</span>
+                </div>
+              </div>
+
+              <p class="size-guide-note" id="sizeGuideNote">
+                <strong>12" Studio Edition (30 cm):</strong> Ideal for study alcoves, reading corners, bedside walls, and thoughtful gifting.
+              </p>
+            </div>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </div>
+              <span class="pillar-num">01</span>
+              <h3>Hand-Curated Miniatures</h3>
+              <p>Dozens of textured book spines, antique radios, miniature instruments, gilded frames, and glazed vessels arranged inside tiered cubbies.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M9 18h6" />
+                  <path d="M10 22h4" />
+                  <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14" />
+                </svg>
+              </div>
+              <span class="pillar-num">02</span>
+              <h3>2700K Warm Ambience</h3>
+              <p>Integrated micro-LED Edison bulbs and glowing candle accents cast a serene golden wash across your room after sundown.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <polyline points="12 7 12 12 15.5 14" />
+                </svg>
+              </div>
+              <span class="pillar-num">03</span>
+              <h3>Whisper-Quiet Horology</h3>
+              <p>Fitted with a non-ticking, high-torque sweep quartz movement for silent precision in bedrooms, libraries, and executive offices.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                  <line x1="12" y1="22.08" x2="12" y2="12" />
+                </svg>
+              </div>
+              <span class="pillar-num">04</span>
+              <h3>Armored Gift Packaging</h3>
+              <p>Each piece is secured inside custom die-cut foam cushioning and double-walled gift crating so every miniature arrives intact.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Concierge Ordering Process -->
+    <section class="section ordering-section" id="ordering">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow centered">
+            <span class="spark-icon" aria-hidden="true">✦</span>
+            <span>Seamless Direct Checkout</span>
+          </div>
+          <h2 class="section-title">How WhatsApp Ordering Works</h2>
+          <p class="section-subtitle">
+            No complicated account signups. Configure your piece, preview your itemized summary, and confirm directly with our studio concierge on WhatsApp.
+          </p>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step-card">
+            <div class="step-badge">Step 01</div>
+            <h3>Select Your Edition &amp; Specs</h3>
+            <p>Choose between the Emerald Conservatory, Burgundy Library, or Walnut Brick Parlor, pick your 12" or 16" frame size, and add an optional gift note.</p>
+          </div>
+
+          <div class="step-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </div>
+
+          <div class="step-card">
+            <div class="step-badge">Step 02</div>
+            <h3>Send Pre-Filled WhatsApp Order</h3>
+            <p>Tap <em>Place Order via WhatsApp</em> inside your Order Bag. Your SKU, specs, quantity, total, and delivery address open pre-formatted in WhatsApp.</p>
+          </div>
+
+          <div class="step-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </div>
+
+          <div class="step-card">
+            <div class="step-badge">Step 03</div>
+            <h3>Pre-Dispatch Studio Verification</h3>
+            <p>Before shipping, our team shares live studio photos &amp; a movement check video of your exact timepiece on WhatsApp along with tracking details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bespoke Commissions & Gift Concierge -->
+    <section class="section bespoke-section" id="bespoke">
+      <div class="container">
+        <div class="bespoke-card reveal">
+          <div class="bespoke-content">
+            <div class="eyebrow">
+              <span class="spark-icon" aria-hidden="true">✦</span>
+              <span>Bespoke Commissions &amp; Luxury Gifting</span>
+            </div>
+            <h2 class="section-title">Need Custom Book Titles, Name Engraving, or Corporate Sets?</h2>
+            <p class="section-copy">
+              Celebrate housewarmings, milestone anniversaries, weddings, or executive gifts. Tell us the occasion and preferred frame mood below to open a tailored custom request with our makers on WhatsApp.
+            </p>
+            <ul class="bespoke-list">
+              <li>Personalized miniature brass/wood nameplate inside the frame</li>
+              <li>Custom miniature book spine titles (favorite authors or family names)</li>
+              <li>Bulk artisan gifting pricing for 5+ units with custom ribbon boxes</li>
+            </ul>
+          </div>
+
+          <form class="bespoke-form" id="bespokeForm">
+            <div class="form-field">
+              <label for="bespokeOccasion">Occasion / Purpose</label>
+              <select id="bespokeOccasion">
+                <option value="Personal Home Decor">Personal Home / Study Decor</option>
+                <option value="Housewarming Gift">Housewarming Gift</option>
+                <option value="Wedding / Anniversary">Wedding or Anniversary Keepsake</option>
+                <option value="Corporate / Executive Gifting">Corporate &amp; Executive Gifting (Bulk)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="bespokeBaseEdition">Preferred Base Edition</label>
+              <select id="bespokeBaseEdition">
+                <option value="The Emerald Conservatory (Forest Green)">The Emerald Conservatory (Forest Green)</option>
+                <option value="The Burgundy Library (Literary Classics)">The Burgundy Library (Literary Classics)</option>
+                <option value="The Walnut Brick Parlor (Vintage Hearth)">The Walnut Brick Parlor (Vintage Hearth)</option>
+                <option value="Custom Color Frame Consultation">Custom Color Frame Consultation</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="bespokeNote">Custom Details / Nameplate Text</label>
+              <textarea id="bespokeNote" rows="3" placeholder="e.g., Add plaque 'The Sharma Library', include Harry Potter &amp; Pride &amp; Prejudice spines..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-block">
+              <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2a9.97 9.97 0 0 0-8.49 15.22L2.4 21.6l4.5-1.12A9.98 9.98 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.41-.51.07-1.16.1-1.88-.13-.43-.14-.99-.33-1.7-.64-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+              </svg>
+              <span>Request Bespoke Quote on WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collector FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <div class="eyebrow centered">
+            <span class="spark-icon" aria-hidden="true">✦</span>
+            <span>Collector Care &amp; Questions</span>
+          </div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How are the clock mechanism and warm interior lights powered?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>The silent sweep quartz movement uses a standard 1× AA battery accessible cleanly from the recessed rear panel. The warm 2700K micro-LED bulbs &amp; candle glows can be ordered with a discrete concealed battery pack (no dangling wall wires) or an optional slim USB touch dimmer cable.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Are the miniature objects securely fixed inside the frame?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Yes. Every miniature book, instrument, ceramic vessel, framed print, and furniture element is permanently bonded with archival resin adhesive and reinforced before final inspection, while also cushioned with multi-zone shipping inserts during transit.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I complete payment after sending my order on WhatsApp?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Once your pre-filled WhatsApp message arrives, our concierge confirms stock/crafting schedule, shares your order confirmation &amp; studio check photos, and provides your preferred payment option (UPI, bank transfer, secure card link, or COD where eligible).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What is the crafting and delivery timeline?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Signature editions are carefully assembled, inspected for movement accuracy, and dispatched within 3–5 business days. Express insured delivery typically arrives within 4–7 days depending on your city.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I clean and hang the timepiece?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Each clock includes a heavy-duty brass keyhole wall mount pre-installed on the rear wood frame along with wall anchor hardware. To dust the miniature shelves gently, use a soft dry makeup or artist brush or cool air puffer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Luxury Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-lockup">
+          <div class="brand-medallion footer-medallion">
+            <img src="assets/logo.png" alt="Apex Collectives Logo" width="56" height="56" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">APEX COLLECTIVES</span>
+            <span class="brand-sub">Bespoke Miniature Dioramas &amp; Horology</span>
+          </div>
+        </div>
+        <p class="footer-tagline">
+          Hand-assembled bookshelf wall clocks combining nostalgic miniature storytelling, warm gallery lighting, and silent quartz precision.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Collection</h4>
+        <a href="#collection">The Emerald Conservatory</a>
+        <a href="#collection">The Burgundy Library</a>
+        <a href="#collection">The Walnut Brick Parlor</a>
+        <a href="#bespoke">Bespoke Commissions</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Concierge</h4>
+        <a href="#ordering">How WhatsApp Ordering Works</a>
+        <a href="#craftsmanship">Size &amp; Wall Guide</a>
+        <a href="#faq">Collector FAQ</a>
+        <button type="button" class="footer-text-btn" id="footerConciergeBtn">Message on WhatsApp</button>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Apex Collectives. All Rights Reserved.</p>
+      <p class="footer-credit">Handcrafted Collectible Timepieces · Ordered Direct via WhatsApp</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Order Bag / WhatsApp Bar -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar">
+    <button type="button" class="btn btn-outline mobile-bar-btn" id="mobileBagBtn">
+      <span>Order Bag (<span id="mobileBagCount">0</span>)</span>
+    </button>
+    <button type="button" class="btn btn-gold mobile-bar-btn" id="mobileOrderBtn">
+      <span>Order via WhatsApp</span>
+    </button>
+  </div>
+
+  <!-- Product Inspection & Configuration Modal -->
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Close product details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-gallery">
+          <div class="modal-image-frame" id="modalImageFrame">
+            <img id="modalProductImage" src="" alt="" />
+            <button type="button" class="zoom-pill" id="modalZoomToggle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+              <span id="modalZoomLabel">Zoom Details</span>
+            </button>
+          </div>
+          <p class="modal-photo-caption">Click Zoom Details to inspect miniature spines, lighting &amp; clock hands up close.</p>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-meta-row">
+            <span class="edition-tag" id="modalEditionTag">Edition 01</span>
+            <span class="sku-tag" id="modalSkuTag">APX-CLK-01</span>
+          </div>
+
+          <h2 class="modal-title" id="modalProductTitle"></h2>
+          <p class="modal-subtitle" id="modalProductSubtitle"></p>
+
+          <div class="modal-price-row">
+            <span class="modal-price" id="modalPrice"></span>
+            <span class="modal-compare-price" id="modalComparePrice"></span>
+            <span class="shipping-chip">Insured Shipping Included</span>
+          </div>
+
+          <p class="modal-full-desc" id="modalFullDesc"></p>
+
+          <div class="modal-highlights">
+            <h3>Notable Miniatures Inside</h3>
+            <ul id="modalHighlightsList"></ul>
+          </div>
+
+          <!-- Configuration Controls -->
+          <div class="modal-config-group">
+            <label class="config-label">Frame Diameter</label>
+            <div class="option-pills" id="modalSizeOptions"></div>
+          </div>
+
+          <div class="modal-config-group">
+            <label class="config-label">Interior Lighting</label>
+            <div class="option-pills" id="modalLightingOptions"></div>
+          </div>
+
+          <div class="modal-config-group">
+            <label class="config-label" for="modalCustomNote">Optional Gift Note / Plaque Text</label>
+            <input type="text" id="modalCustomNote" class="text-input" placeholder="e.g., Happy Housewarming! / Brass plaque: 'The Khan Study'" />
+          </div>
+
+          <div class="modal-specs-box" id="modalSpecsBox"></div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-outline btn-lg" id="modalAddToBagBtn">
+              Add to Order Bag
+            </button>
+            <button type="button" class="btn btn-gold btn-lg" id="modalWhatsAppOrderBtn">
+              <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2a9.97 9.97 0 0 0-8.49 15.22L2.4 21.6l4.5-1.12A9.98 9.98 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.41-.51.07-1.16.1-1.88-.13-.43-.14-.99-.33-1.7-.64-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+              </svg>
+              <span>Order Now on WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Order Bag & WhatsApp Checkout Drawer -->
+  <div class="drawer-backdrop" id="cartDrawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title-wrap">
+        <div class="brand-medallion drawer-medallion">
+          <img src="assets/logo.png" alt="" width="36" height="36" />
+        </div>
+        <div>
+          <h2 id="drawerTitle">Your Order Bag</h2>
+          <p class="drawer-subtitle">Review pieces &amp; dispatch order on WhatsApp</p>
+        </div>
+      </div>
+      <button type="button" class="drawer-close" id="closeCartDrawer" aria-label="Close order bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-scroll">
+      <!-- Empty Bag State -->
+      <div class="empty-bag" id="emptyBagState">
+        <div class="empty-bag-icon" aria-hidden="true">✦</div>
+        <h3>Your Collection Bag is Empty</h3>
+        <p>Select one of our signature diorama timepieces to build your WhatsApp order, or chat with our concierge directly.</p>
+        <div class="empty-bag-actions">
+          <button type="button" class="btn btn-gold" id="emptyBrowseBtn">Browse Signature Trio</button>
+          <button type="button" class="btn btn-outline" id="emptyInquiryBtn">General WhatsApp Inquiry</button>
+        </div>
+      </div>
+
+      <!-- Populated Bag Items & Checkout Form -->
+      <div class="populated-bag" id="populatedBagState" hidden>
+        <div class="cart-items-list" id="cartItemsList">
+          <!-- Rendered by js/app.js -->
+        </div>
+
+        <div class="order-totals-card">
+          <div class="total-line">
+            <span>Crafted Subtotal</span>
+            <strong id="bagSubtotal">₹0</strong>
+          </div>
+          <div class="total-line">
+            <span>Armored Insured Delivery</span>
+            <span class="free-badge">Complimentary</span>
+          </div>
+          <div class="total-line grand-total">
+            <span>Estimated Total</span>
+            <strong id="bagTotal">₹0</strong>
+          </div>
+        </div>
+
+        <!-- Customer Delivery Details for Pre-Filled WhatsApp Message -->
+        <form class="checkout-form" id="whatsappCheckoutForm">
+          <div class="checkout-form-header">
+            <h3>Delivery &amp; Personalization Details</h3>
+            <span>Included automatically in your WhatsApp order</span>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="custName">Full Name <span class="req">*</span></label>
+              <input type="text" id="custName" required placeholder="Your full name" />
+            </div>
+            <div class="form-field">
+              <label for="custPhone">Contact Number</label>
+              <input type="tel" id="custPhone" placeholder="Mobile / WhatsApp no." />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="custAddress">City, Address &amp; PIN / Postal Code <span class="req">*</span></label>
+            <textarea id="custAddress" rows="2" required placeholder="House / Apartment, Street, Landmark, City &amp; PIN Code"></textarea>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="custPayment">Preferred Payment</label>
+              <select id="custPayment">
+                <option value="UPI / GPay / PhonePe">UPI / GPay / PhonePe</option>
+                <option value="Card Payment Link">Secure Card Link</option>
+                <option value="Bank Transfer (IMPS/NEFT)">Bank Transfer</option>
+                <option value="Cash on Delivery (Check Eligibility)">COD Availability Check</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="custOrderNote">Overall Gift / Delivery Note</label>
+              <input type="text" id="custOrderNote" placeholder="Optional wrapping or instructions" />
+            </div>
+          </div>
+
+          <!-- Collapsible Live WhatsApp Preview -->
+          <details class="wa-preview-details">
+            <summary>Preview formatted WhatsApp order message</summary>
+            <pre class="wa-preview-code" id="waMessagePreview"></pre>
+          </details>
+
+          <p class="form-validation-msg" id="checkoutErrorMsg" role="alert" hidden></p>
+
+          <div class="drawer-cta-stack">
+            <button type="submit" class="btn btn-whatsapp btn-lg btn-block">
+              <svg class="icon-svg-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2a9.97 9.97 0 0 0-8.49 15.22L2.4 21.6l4.5-1.12A9.98 9.98 0 1 0 12.03 2zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.41-.51.07-1.16.1-1.88-.13-.43-.14-.99-.33-1.7-.64-2.99-1.29-4.94-4.31-5.09-4.51-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.17 1.43z"/>
+              </svg>
+              <span>Place Order on WhatsApp</span>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-block" id="copyOrderMsgBtn">
+              Copy Formatted Order Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
